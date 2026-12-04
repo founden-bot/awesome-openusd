@@ -116,6 +116,7 @@ You can find the latest [products using OpenUSD on openusd.org](https://openusd.
 
 ### Converters & File Format Plugins
 
+- [Almighty 3D USDZ Tools](https://almighty.you/glb-to-usdz) - Free zero-upload local browser converters and viewer for GLB-to-USDZ, FBX-to-USDZ, and USDZ inspection (plus AI text/photo-to-3D generation and a keyless MCP server).
 - [Adobe USD File Format Plugins](https://github.com/adobe/USD-Fileformat-plugins) – A collection of file format plugins for FBX, glTF, OBJ, PLY, SBSAR, SPZ, and STL.
 - [fspy-USD](https://github.com/Vochsel/fspy-USD) – Converts fSpy camera matching file to USD.
 - [gltf2usd](https://github.com/kcoley/gltf2usd) – glTF to USD converter with ARKit/USDZ support.
